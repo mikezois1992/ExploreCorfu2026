@@ -29,7 +29,7 @@ The application combines tourist information, interactive maps, GPS navigation, 
 
 ```bash
 git clone https://github.com/mikezois1992/ExploreCorfu2026.git
-cd explore_Corfu
+cd ExploreCorfu2026
 git lfs install
 git lfs pull
 python3 -m venv .venv-local
